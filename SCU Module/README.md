@@ -100,6 +100,14 @@ step-by-step guide (Azure CLI and Portal methods, plus verification):
 
 - [docs/APP-REGISTRATION.md](docs/APP-REGISTRATION.md)
 
+## Manual deployment walkthrough
+
+A screenshot-verified, click-by-click companion: Entra app registration, Power BI
+usage dashboards, and three ways to automate SCU data collection (Logic App,
+Power Automate, Power Query).
+
+- [Manual Deployment/README.md](Manual%20Deployment/README.md)
+
 ---
 
 **Developer**: Dr Muataz Awad
